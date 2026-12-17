@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FullStory",
-            url: "https://ios-releases.fullstory.com/fullstory-1.76.3-xcframework.zip",
-            checksum: "3e41b208881e746d71e824122cbc7cdda4c342486f8c6a3985cc10516a61a6a1"
+            url: "https://ios-releases.fullstory.com/fullstory-1.77.0-xcframework.zip",
+            checksum: "484bb837b0629ec4061c57cce78c35542026be72f0ef1854a4cddabbfd1715ec"
         ),
     ]
 )
